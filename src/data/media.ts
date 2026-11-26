@@ -127,9 +127,9 @@ export const photos: Photo[] = [
 export const videos: Video[] = [
   {
     id: 1,
-    title: "Imad Selim - Official Music Video",
-    youtubeUrl: "https://www.youtube.com/embed/OoNDOBWy8-U",
-    dateISO: "2025-12-15"
+    title: "Imad Selim - Song 11",
+    youtubeUrl: "https://www.youtube.com/embed/p_PoVLgPtu8",
+    dateISO: "2026-11-26"
   },
   {
     id: 2,

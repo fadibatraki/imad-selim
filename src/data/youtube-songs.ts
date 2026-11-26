@@ -8,6 +8,18 @@ export interface YouTubeSong {
 /** أضف أغاني المطرب هنا. يقبل الرابط العادي أو المختصر أو رابط embed. */
 export const youtubeSongs: YouTubeSong[] = [
   {
+    id: 11,
+    title: "Imad Selim - Song 11",
+    youtubeUrl: "https://youtu.be/p_PoVLgPtu8?si=1HyVKugLrrT9SMfc",
+    dateISO: "2026-11-26",
+  },
+  {
+    id: 12,
+    title: "Imad Selim - Song 12",
+    youtubeUrl: "https://youtu.be/93JVWA3nyJg?si=hJpyL4Bh0gWx353g",
+    dateISO: "2026-11-26",
+  },
+  {
     id: 1,
     title: "Imad Selim - Song 01",
     youtubeUrl: "https://youtu.be/hKpANIAhMx4?si=HqBSFAUIxMk4FoBq",
@@ -66,17 +78,5 @@ export const youtubeSongs: YouTubeSong[] = [
     title: "Imad Selim - Song 10",
     youtubeUrl: "https://youtu.be/jP-K-SBV0rM?si=_E8U9JRRxltRPRi0",
     dateISO: "2026-07-20",
-  },
-  {
-    id: 11,
-    title: "Imad Selim - Song 11",
-    youtubeUrl: "https://youtu.be/p_PoVLgPtu8?si=1HyVKugLrrT9SMfc",
-    dateISO: "2026-11-26",
-  },
-  {
-    id: 12,
-    title: "Imad Selim - Song 12",
-    youtubeUrl: "https://youtu.be/93JVWA3nyJg?si=hJpyL4Bh0gWx353g",
-    dateISO: "2026-11-26",
   },
 ];
